@@ -23,50 +23,50 @@ Hospitals manage large volumes of patient admissions, treatments, and billing tr
 
 > PSQL
 
-  counting the total values 
-  checking missing values
-  creating a backup table
-  Remove duplicate records
-  creating a cleaned table without exact duplicate rows 
-  removing duplicate records
-  check negative billing amounts
-  Total admissions
-  Average patient age
-  Total and average billing
-  Average length of stay
-  Patients by gender
-  Admissions by medical condition
-  Admissions by admission type
-  Average billing by medical condition
-  Average length of stay by condition
-  Admissions by insurance provider
-  Medication usage
-  Monthly admission trend
-  Yearly admission trend
-  Age-group analysis
-  Abnormal test-result rate by CONDITIONAL
-  Emergency admission rate
+- counting the total values 
+- checking missing values
+-  creating a backup table
+-  Remove duplicate records
+-  creating a cleaned table without exact duplicate rows 
+-  removing duplicate records
+-  check negative billing amounts
+-  Total admissions
+-  Average patient age
+-  Total and average billing
+-  Average length of stay
+-  Patients by gender
+-  Admissions by medical condition
+-  Admissions by admission type
+-  Average billing by medical condition
+-  Average length of stay by condition
+-  Admissions by insurance provider
+-  Medication usage
+-  Monthly admission trend
+-  Yearly admission trend
+-  Age-group analysis
+-  Abnormal test-result rate by CONDITIONAL
+-  Emergency admission rate
 
 > PYTHON
 
- checking missing values and duplicates
- Clean the data
- Standardize patient-name capitalization
- Remove exact duplicate rows
- Convert dates
- Create length-of-stay column
- Mark billing records as valid or negative
- Create age groups
- Create date columns
- Calculate KPIs
- Medical-condition chart
- Admission-type chart 
- Gender distribution
- Monthly admission trend 
- Average billing by medical condition 
- Test results by condition
- Average length of stay by condition 
- Export cleaned data 
+- checking missing values and duplicates
+- Clean the data
+- Standardize patient-name capitalization
+- Remove exact duplicate rows
+- Convert dates
+- Create length-of-stay column
+- Mark billing records as valid or negative
+- Create age groups
+- Create date columns
+- Calculate KPIs
+- Medical-condition chart
+- Admission-type chart 
+- Gender distribution
+- Monthly admission trend 
+- Average billing by medical condition 
+- Test results by condition
+- Average length of stay by condition 
+- Export cleaned data 
 
 > POWER BI
 
@@ -177,6 +177,3 @@ The Hospital Patient Analysis Dashboard provides a comprehensive view of patient
 Abhishek Yadav 
 
 Data Analyst | Power BI Developer | SQL | Python | Healthcare Analytics Enthusiast
-
----
-
